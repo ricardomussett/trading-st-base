@@ -1,0 +1,2 @@
+https://www.bitget.com/es/data-download/spot-k-line
+https://data.binance.vision/?prefix=data/futures/um/
