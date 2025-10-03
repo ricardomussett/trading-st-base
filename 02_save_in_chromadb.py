@@ -65,7 +65,10 @@ except Exception as e:
 
 print("creando coleccion en db")
 # Crear una colección
-collection = client.create_collection(name=coin)
+collection = client.create_collection(
+    name=coin
+    )
+    
 
 #-----------------------------------------------------------------------
 #DATA
@@ -116,10 +119,6 @@ for i in tqdm(range(len(df) - n_points)):
     #normalizacion
     close_prices = df_aux['close'].values
     normalized_prices = normalize_window(close_prices, method='minmax')
-
-    # df_aux['close_nor1'] = (df_aux.close - df_aux.close.min()) / (df_aux.close.max() - df_aux.close.min())
-    # df_aux['close_nor2'] = df_aux.close / df_aux.close.max()
-    # vector = df_aux.close_nor1.to_list()
 
     vector = normalized_prices.tolist()
 
